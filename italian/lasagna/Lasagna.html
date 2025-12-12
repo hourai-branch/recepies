@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Lasagna</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="lasagne-alla-bolognese">Lasagne alla Bolognese</h1>
+<p>10–14 minutes</p>
+<hr />
+<p><img src="Lasagna_files/Lasagne-alla-Bolognese_450x300.jpg" width="450"
+height="300" alt="Lasagne alla bolognese" /></p>
+<p>Lasagne alla bolognese are an institution, the quintessential <a
+href="https://ricette.giallozafferano.it/Lasagne-al-forno.html"
+title="Lasagne al forno">baked lasagna</a>, the typical Sunday dish.
+This rich and flavorful <a
+href="https://www.giallozafferano.it/ricette-cat/Primi/"
+title="Primi piatti">first course</a> originates from <a
+href="https://www.giallozafferano.it/ricette-cat/regionali/Emilia-Romagna/"
+title="Ricette Emilia Romagna">Emilia</a> and specifically from the city
+of Bologna. A recipe known, appreciated, made and remade for <a
+href="https://www.giallozafferano.it/ricette-primi-piatti-natale"
+title="Primi piatti di Natale">holidays</a> and beyond, which has become
+a true symbol of Italian cuisine, tasted and shared all over the
+world.</p>
+<p>Lasagna consists of layers of fresh green egg pasta, seasoned with
+classic <a
+href="https://ricette.giallozafferano.it/Ragu-alla-bolognese.html"
+title="Ragù alla bolognese">Bolognese ragù</a>, <a
+href="https://ricette.giallozafferano.it/Besciamella.html"
+title="Besciamella">béchamel</a>, and grated cheese.</p>
+<p>Of course, there are many delicious variations such as <a
+href="https://ricette.giallozafferano.it/Lasagne-ai-funghi.html"
+title="Lasagne ai funghi">mushroom lasagna</a>, perfect for autumn
+menus, <a
+href="https://ricette.giallozafferano.it/Lasagne-ai-carciofi.html"
+title="Lasagne ai carciofi">artichoke lasagna</a>, ideal for winter and
+spring, or <a
+href="https://ricette.giallozafferano.it/Lasagna-bianca.html"
+title="Lasagna bianca">white lasagna</a> without tomato, and even <a
+href="https://ricette.giallozafferano.it/Lasagne-senza-besciamella.html"
+title="Lasagne senza besciamella">lasagna without béchamel</a>.</p>
+<p>There are also creative reinterpretations like <a
+href="https://ricette.giallozafferano.it/Girelle-di-lasagne-al-ragu.html">lasagna
+ragù pinwheels</a>, or <a
+href="https://ricette.giallozafferano.it/Pacchetti-di-lasagne-con-zucchine.html">lasagna
+parcels with zucchini</a>, as well as alternative cooking methods like
+<a
+href="https://ricette.giallozafferano.it/Lasagne-al-pesto-al-microonde.html">microwave
+pesto lasagna</a>.</p>
+<p>From preparation to ingredients, this dish is the quintessence of the
+“richness” of traditional Bolognese cuisine, also famous for many other
+fresh pasta recipes and more… just think of <a
+href="https://ricette.giallozafferano.it/Gnocco-fritto.html">gnocco
+fritto</a>.</p>
+<p>All that’s left is to prepare and enjoy lasagne alla bolognese with
+your family for a truly special day… for example as a <a
+href="https://www.giallozafferano.it/ricette-di-pasta-per-Natale">pasta
+recipe</a> for the <a
+href="https://www.giallozafferano.it/menu-di-natale">Christmas menu</a>
+to celebrate in the name of <a
+href="https://www.giallozafferano.it/menu-di-natale-tradizionale">tradition</a>!</p>
+<p>Also discover the variation of <a
+href="https://ricette.giallozafferano.it/Lasagne-verdi-con-ragu-alla-bolognese.html">green
+lasagna with Bolognese ragù</a> and many other tasty <a
+href="https://ricette.giallozafferano.it/ricette-con-le-Lasagne/">lasagna
+recipes</a>:</p>
+<ul>
+<li><a
+href="https://ricette.giallozafferano.it/Lasagne-di-carnevale.html">Carnival
+Lasagna</a></li>
+<li><a
+href="https://ricette.giallozafferano.it/Lasagne-con-ragu-di-salsiccia.html">Lasagna
+with sausage ragù</a></li>
+<li><a
+href="https://ricette.giallozafferano.it/Lasagne-al-ragu-bianco-e-zucchine.html">White
+ragù and zucchini lasagna</a></li>
+<li><a
+href="https://ricette.giallozafferano.it/Lasagne-zucca-e-salsiccia.html">Pumpkin
+and sausage lasagna</a></li>
+<li><a
+href="https://ricette.giallozafferano.it/Lasagne-montanare.html">Mountain-style
+lasagna</a></li>
+<li><a
+href="https://ricette.giallozafferano.it/Lasagne-al-pistacchio.html">Pistachio
+lasagna</a></li>
+<li><a
+href="https://ricette.giallozafferano.it/Fagottini-di-lasagne.html">Lasagna
+bundles</a></li>
+</ul>
+<p>And here are some delicious vegetarian variations:</p>
+<ul>
+<li><a
+href="https://ricette.giallozafferano.it/Lasagne-vegetariane.html">Vegetarian
+lasagna</a></li>
+<li><a
+href="https://ricette.giallozafferano.it/Lasagne-alla-Norma.html">Norma-style
+lasagna</a></li>
+<li><a
+href="https://ricette.giallozafferano.it/Lasagne-al-pesto.html">Pesto
+lasagna</a></li>
+<li><a
+href="https://ricette.giallozafferano.it/Lasagne-alle-zucchine.html">Zucchini
+lasagna</a></li>
+<li><a
+href="https://ricette.giallozafferano.it/Lasagne-bianche-vegetariane.html">White
+vegetarian lasagna</a></li>
+</ul>
+<p><a
+href="https://www.giallozafferano.com/recipes/Lasagne-alla-Bolognese.html"
+id="gz-translation-link" title="Lasagne alla Bolognese"><span> <img
+src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAzMiAzMiI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHVzZSB4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgLz4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvc3ZnPg==" />
+</span> <span>Lasagne alla Bolognese</span></a></p>
+<p>To prepare lasagne alla bolognese, start with the ragù: trim and chop
+the onion, celery, and carrot finely with a knife.</p>
+<p>Chop the fresh pancetta as well. In a non-stick pot, or one made of
+aluminum or enameled cast iron, melt the chopped pancetta in hot oil.
+Cook over moderate, steady heat until well browned.</p>
+<p>Add the vegetables for the soffritto and let the mixture soften
+slowly over medium-low heat, stirring often (the onion must not take on
+any burnt flavor). Raise the heat and add the ground meat, stirring
+thoroughly.</p>
+<p>Cook for about ten minutes, until it “sizzles” and appears dry.
+Deglaze with wine and let it evaporate completely until the alcohol
+smell disappears, then add the double-concentrated tomato paste.</p>
+<p>Add the tomato purée and the hot broth. Continue cooking over low
+heat with the lid on for about 2 hours.</p>
+<p>Halfway through, adjust salt and pepper. The ragù should become a
+deep orange color, rich and creamy.</p>
+<p>Meanwhile, prepare the fresh pasta: first, place the spinach in a
+pot, add a little water, cover, and cook until wilted (5–6 minutes
+total).</p>
+<p>Drain the spinach, let cool, and squeeze well. Transfer them to a
+mixer and blend with the egg and 2 yolks until you get a purée.</p>
+<p>On a work surface, pour the semolina and 00 flour, make a well in the
+center, and add the egg-spinach mixture. Start mixing with a fork,
+gradually incorporating the flour.</p>
+<p>Once combined, knead by hand until you obtain a smooth dough. Wrap it
+in plastic wrap and let rest 30 minutes at room temperature.</p>
+<p>Meanwhile prepare the béchamel: heat the milk without boiling it. In
+another pot, melt the butter. Add the flour all at once and cook for a
+few minutes until a golden roux forms.</p>
+<p>Pour in the hot milk in 3 additions, stirring well. Salt and flavor
+with nutmeg. Stir until a creamy but fairly fluid béchamel forms.</p>
+<p>Cover with plastic wrap touching the surface and set aside.</p>
+<p>After the pasta has rested, take the dough and cut off a piece,
+keeping the rest covered so it doesn’t dry out. Dust the piece with
+flour, flatten, and roll in a pasta machine starting at the thickest
+setting.</p>
+<p>Fold the sheet, dust lightly, and continue rolling while decreasing
+thickness until obtaining a 0.5 mm sheet. Cut rectangles measuring 26×17
+cm; the raw pasta sheet should be 1 cm smaller than the baking dish
+dimensions.</p>
+<p>Bring a pot of water to a boil and salt lightly. When boiling,
+submerge one sheet at a time, wait 30–40 seconds, then lift with a
+skimmer.</p>
+<p>Transfer to a tray with a tea towel and pat dry. Continue, laying out
+the blanched sheets side-by-side without overlapping.</p>
+<p>When the ragù is ready, adjust seasoning and assemble the lasagna.
+Take a 30×20 cm dish and spread a thin layer of béchamel, then ragù.</p>
+<p>Place the first pasta sheet, then another layer of béchamel and ragù.
+Sprinkle a portion of grated Parmesan.</p>
+<p>Place another pasta sheet on top and continue until you create 6
+layers. After placing the final sheet, cover completely with the
+remaining ragù, then sprinkle grated cheese.</p>
+<p>Add small knobs of butter and bake in a preheated static oven at
+170°C (338°F) for 40 minutes. The lasagne alla bolognese are ready—let
+cool slightly before serving.</p>
+<p>Lasagne alla bolognese can be stored in the refrigerator for 1–2
+days, covered with plastic wrap or in an airtight container. They can be
+prepared the day before, stored in the fridge, and baked the next
+day.</p>
+<p>They can be frozen, but only if all ingredients used were
+fresh—preferably frozen uncooked: to bake them, thaw in the refrigerator
+about 24 hours beforehand and then cook in the oven.</p>
+<p>Bolognese ragù can be stored in the fridge in an airtight container
+for up to 2–3 days. It can also be frozen.</p>
+<h3 id="allowed-variations-in-bolognese-ragù">Allowed variations in
+Bolognese ragù</h3>
+<p>Variations include different combinations of meats. You can use mixed
+meats, preferably about 60% beef and 40% pork, choosing cuts such as
+loin or neck. Alternatively, knife-chopped meats can be used for a more
+rustic and flavorful result. Pancetta may be replaced with flat or
+rolled pork pancetta instead of fresh. A subtle hint of nutmeg may be
+added to enrich the taste.</p>
+<h3 id="not-allowed-variations">Not allowed variations</h3>
+<p>Some ingredient choices are not permitted as they do not respect
+tradition. Veal and smoked pancetta are not allowed. Using only pork is
+to be avoided, as well as adding garlic, rosemary, parsley, or other
+herbs and spices that alter the authentic flavor. Brandy cannot replace
+wine (red or white), and adding flour as a thickener is not allowed.</p>
+<h3 id="optional-enrichments">Optional enrichments</h3>
+<p>Bolognese ragù can be enriched with ingredients that enhance its
+flavor and texture. For example, chicken livers, hearts, and gizzards
+can be added for a more intense flavor. Pork sausage, peeled and
+crumbled, is also an excellent choice to give the dish more richness. At
+the end of cooking, blanched peas may be added for a fresh note, or
+dried porcini mushrooms (previously soaked) for a deep and
+characteristic aroma.</p>
+<p>You can choose vegetable or meat broth, as long as it is not
+salty.</p>
+</body>
+</html>
